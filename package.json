@@ -1,0 +1,29 @@
+{
+  "name": "chilipiper-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for ChiliPiper - route leads, generate booking links, and manage scheduling via Claude Code, Cursor, or any MCP client.",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "chilipiper-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "chilipiper",
+    "chili-piper",
+    "scheduling",
+    "lead-routing",
+    "model-context-protocol",
+    "claude",
+    "ai"
+  ],
+  "author": "hyypeman",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^4.3.6"
+  }
+}
